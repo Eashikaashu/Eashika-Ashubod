@@ -4,24 +4,24 @@
 
 ## Profile
 
-- [About Eashika Ashubod](https://ashubod.com/about.html): About Eashika Ashubod: IT for Business undergraduate at NIBM, Colombo, with Coventry University. Education, certification, IEEE membership, interests, and volunteering.
-- [Contact Eashika Ashubod](https://ashubod.com/contact.html): Contact Eashika Ashubod, an IT for Business undergraduate in Sri Lanka, about technology, business analysis, and projects.
-- [Event Videos and Media](https://ashubod.com/photography.html): Event videos filmed, edited, or directed by Eashika Ashubod, including IEEEXtreme 20.0 at NIBM and the NIBM CodeX AI for Learning workshop.
+- [About Eashika Ashubod](https://ashubod.com/about): About Eashika Ashubod: IT for Business undergraduate at NIBM, Colombo, with Coventry University. Education, certification, IEEE membership, interests, and volunteering.
+- [Contact Eashika Ashubod](https://ashubod.com/contact): Contact Eashika Ashubod, an IT for Business undergraduate in Sri Lanka, about technology, business analysis, and projects.
+- [Event Videos and Media](https://ashubod.com/photography): Event videos filmed, edited, or directed by Eashika Ashubod, including IEEEXtreme 20.0 at NIBM and the NIBM CodeX AI for Learning workshop.
 
 ## Projects
 
-- [LankaWeather: Sri Lanka Weather and Flood Map](https://ashubod.com/project-lankaweather.html): LankaWeather is an NIBM final year project by Eashika Ashubod that brings Sri Lanka's weather, rain, river, flood, and landslide information onto one map.
-- [ApertureX Smart Backpack for Content Creators](https://ashubod.com/project-aperturex.html): ApertureX is a smart backpack concept for content creators, with security alerts, location tracking, charging, and a gear checklist. Project lead: Eashika Ashubod.
-- [SmartMove Transport Management System](https://ashubod.com/project-smartmove.html): SmartMove is a transport management system group project at NIBM, built with React, Express, Oracle PL/SQL, and MongoDB. Developer: Eashika Ashubod.
-- [Event Ticket Booking System with UiPath RPA](https://ashubod.com/project-event-ticket.html): An RPA group project for NIBM events using UiPath, Power Apps, Power Automate, and SharePoint. Eashika Ashubod worked on process design, the bot, and OCR validation.
-- [Hospital Management System in C# and SQL](https://ashubod.com/project-hospital.html): A hospital management system coursework project by Eashika Ashubod, covering EER modelling, SQL Server database design, and a C# desktop application.
-- [Ashu Catering Service Website](https://ashubod.com/project-catering.html): A responsive website by Eashika Ashubod for a catering, event rental, and transport service in Sri Lanka, with menus, a gallery, and WhatsApp enquiries.
-- [Personal Portfolio and AshuBlog](https://ashubod.com/project-portfolio-blog.html): How Eashika Ashubod built this portfolio and AshuBlog, a technology blog in English and Sinhala about AI, world models, and 6G.
+- [LankaWeather: Sri Lanka Weather and Flood Map](https://ashubod.com/project-lankaweather): LankaWeather is an NIBM final year project by Eashika Ashubod that brings Sri Lanka's weather, rain, river, flood, and landslide information onto one map.
+- [ApertureX Smart Backpack for Content Creators](https://ashubod.com/project-aperturex): ApertureX is a smart backpack concept for content creators, with security alerts, location tracking, charging, and a gear checklist. Project lead: Eashika Ashubod.
+- [SmartMove Transport Management System](https://ashubod.com/project-smartmove): SmartMove is a transport management system group project at NIBM, built with React, Express, Oracle PL/SQL, and MongoDB. Developer: Eashika Ashubod.
+- [Event Ticket Booking System with UiPath RPA](https://ashubod.com/project-event-ticket): An RPA group project for NIBM events using UiPath, Power Apps, Power Automate, and SharePoint. Eashika Ashubod worked on process design, the bot, and OCR validation.
+- [Hospital Management System in C# and SQL](https://ashubod.com/project-hospital): A hospital management system coursework project by Eashika Ashubod, covering EER modelling, SQL Server database design, and a C# desktop application.
+- [Ashu Catering Service Website](https://ashubod.com/project-catering): A responsive website by Eashika Ashubod for a catering, event rental, and transport service in Sri Lanka, with menus, a gallery, and WhatsApp enquiries.
+- [Personal Portfolio and AshuBlog](https://ashubod.com/project-portfolio-blog): How Eashika Ashubod built this portfolio and AshuBlog, a technology blog in English and Sinhala about AI, world models, and 6G.
 
 ## Research and reports
 
-- [LinkedIn and Career Opportunities, IT Undergraduates in Sri Lanka: Abstract](https://ashubod.com/view-research-abstract.html): Abstract of a survey of 76 IT undergraduates in Sri Lanka on LinkedIn usage and perceived career opportunities, co-authored by Eashika Ashubod, NIBM.
-- [LinkedIn and Career Opportunities, IT Undergraduates in Sri Lanka: Extended Abstract](https://ashubod.com/view-research-extended-abstract.html): Extended abstract on LinkedIn usage and perceived career opportunities among 76 IT undergraduates in Sri Lanka, co-authored by Eashika Ashubod, NIBM.
-- [Impact of LinkedIn Professionalism on IT Undergraduates](https://ashubod.com/view-linkedin-research.html): A group research report from NIBM on the impact of LinkedIn professionalism on IT undergraduate students, co-authored by Eashika Ashubod.
-- [Hayleys PLC ERP Analysis Report](https://ashubod.com/view-hayleys-report.html): A group coursework report from NIBM on Hayleys PLC: organisation analysis, business processes, current information systems, and ERP solution design.
-- [Hayleys PLC ERP Analysis Slides](https://ashubod.com/view-hayleys-slides.html): Slides from an NIBM group project on Hayleys PLC, covering current systems, ERP modules, and a three-tier ERP architecture.
+- [LinkedIn and Career Opportunities, IT Undergraduates in Sri Lanka: Abstract](https://ashubod.com/view-research-abstract): Abstract of a survey of 76 IT undergraduates in Sri Lanka on LinkedIn usage and perceived career opportunities, co-authored by Eashika Ashubod, NIBM.
+- [LinkedIn and Career Opportunities, IT Undergraduates in Sri Lanka: Extended Abstract](https://ashubod.com/view-research-extended-abstract): Extended abstract on LinkedIn usage and perceived career opportunities among 76 IT undergraduates in Sri Lanka, co-authored by Eashika Ashubod, NIBM.
+- [Impact of LinkedIn Professionalism on IT Undergraduates](https://ashubod.com/view-linkedin-research): A group research report from NIBM on the impact of LinkedIn professionalism on IT undergraduate students, co-authored by Eashika Ashubod.
+- [Hayleys PLC ERP Analysis Report](https://ashubod.com/view-hayleys-report): A group coursework report from NIBM on Hayleys PLC: organisation analysis, business processes, current information systems, and ERP solution design.
+- [Hayleys PLC ERP Analysis Slides](https://ashubod.com/view-hayleys-slides): Slides from an NIBM group project on Hayleys PLC, covering current systems, ERP modules, and a three-tier ERP architecture.

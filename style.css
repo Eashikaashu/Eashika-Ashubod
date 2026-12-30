@@ -26,7 +26,7 @@ img{max-width:100%;height:auto;display:block}
 .home .brand,.home .top nav a{color:#fff}
 /* intro */
 .intro{padding:72px 0 64px}
-.intro h1{font-size:clamp(2.6rem,6.4vw,5rem);line-height:1;letter-spacing:-.03em;max-width:16ch}
+.intro h1{overflow-wrap:break-word;font-size:clamp(2.2rem,6.4vw,5rem);line-height:1;letter-spacing:-.03em;max-width:16ch}
 .view .intro h1{font-size:clamp(1.8rem,3.6vw,2.8rem);line-height:1.1;max-width:30ch}
 .intro .lead{font-size:1.4rem;line-height:1.45;margin:26px 0 0;max-width:48ch;color:var(--ink)}
 .back{display:inline-block;margin-bottom:20px}
@@ -134,6 +134,7 @@ thead th{padding-top:0}
 .hero .wrap{display:block;height:auto}.hero-text{padding:128px 0 0}.portrait{position:static;height:auto;width:calc(100% + 48px);margin:4px -24px 0}
 .panels{grid-template-columns:1fr;gap:10px;padding:0}.panel .screen{height:300px}.panel{min-height:0;padding:56px 24px 0}.panel.black img{height:330px}.panel .button{margin-bottom:36px}.outside{grid-template-columns:1fr}.outside .tall{grid-row:auto}.reel{padding:32px 24px}.years li{grid-template-columns:1fr;gap:8px}
 .work,.media-item{grid-template-columns:1fr;gap:20px}.pairs{columns:1}.dated li{grid-template-columns:1fr}.stack thead{display:none}.stack tr{display:block;padding:12px 0;border-bottom:1px solid var(--line)}.stack th,.stack td{display:block;border:0;padding:0 0 4px}}
+@media(min-width:380px) and (max-width:760px){.intro h1{font-size:2.6rem}}
 @media(max-width:760px){.top nav{font-size:clamp(.8rem,3.9vw,1rem)}.top nav a{padding:9px 0}
 .media-video iframe{display:none}.media-item .media-copy>h2,.media-item .media-copy>.button{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
 .media-item{padding:0 0 40px;border:0}
