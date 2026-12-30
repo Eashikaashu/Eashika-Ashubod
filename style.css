@@ -21,7 +21,7 @@ img{max-width:100%;height:auto;display:block}
 .top nav{display:flex;flex-wrap:wrap;gap:2px 28px}
 .top nav a{color:var(--ink);text-decoration:none;padding:4px 0;border-bottom:2px solid transparent}
 .top nav a:hover{border-color:var(--line)}
-.top nav a[aria-current]{border-color:var(--red)}
+.top nav a[aria-current]{border-color:var(--blue)}
 .home .top{position:absolute;left:0;right:0;top:0;background:none;z-index:2}
 .home .brand,.home .top nav a{color:#fff}
 /* intro */
