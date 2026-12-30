@@ -24,7 +24,7 @@ img{max-width:100%;height:auto;display:block}
 .top nav a[aria-current]{border-color:var(--gold);font-weight:600}
 /* intro */
 .intro{padding:72px 0 48px}
-.intro h1{max-width:21ch}.home .intro h1{max-width:24ch}
+.intro h1{max-width:21ch}.home .intro .lead{font-size:1.4rem;line-height:1.45;color:var(--ink);max-width:52ch}@media(max-width:760px){.home .intro .lead{font-size:1.2rem}}
 .intro .lead{font-size:1.2rem;line-height:1.5;margin:22px 0 0;max-width:58ch}
 .back{display:inline-block;margin-bottom:18px}
 .actions{display:flex;flex-wrap:wrap;gap:12px 14px;margin-top:28px;align-items:center}
