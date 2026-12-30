@@ -6,7 +6,7 @@
 
 - [About Eashika Ashubod](https://ashubod.com/about): About Eashika Ashubod: IT for Business undergraduate at NIBM, Colombo, with Coventry University. Education, certification, IEEE membership, interests, and volunteering.
 - [Contact Eashika Ashubod](https://ashubod.com/contact): Contact Eashika Ashubod, an IT for Business undergraduate in Sri Lanka, about technology, business analysis, and projects.
-- [Event Videos and Media](https://ashubod.com/photography): Event videos filmed, edited, or directed by Eashika Ashubod, including IEEEXtreme 20.0 at NIBM and the NIBM CodeX AI for Learning workshop.
+- [Event Videos and Media](https://ashubod.com/media): Event videos filmed, edited, or directed by Eashika Ashubod, including IEEEXtreme 20.0 at NIBM and the NIBM CodeX AI for Learning workshop.
 
 ## Projects
 
