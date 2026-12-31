@@ -1,5 +1,7 @@
 /* Light and dark mode. Light is the first look; a visitor's choice is remembered in their browser. */
 (function(){
+/* The old CV link opens this site through htmlpreview, where the menu links break. Send those visitors to the same page on ashubod.com. */
+if(location.hostname==="htmlpreview.github.io"){var page=(location.search.match(/\/Eashika-Ashubod\/blob\/main\/([\w-]+)\.html/)||[])[1]||"";location.replace("https://www.ashubod.com/"+(page==="index"?"":page));return;}
 var root=document.documentElement,KEY="theme";
 function read(){try{return localStorage.getItem(KEY)==="dark"?"dark":"light";}catch(e){return "light";}}
 function paint(mode){root.setAttribute("data-theme",mode);var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=mode==="dark"?"#0b1622":"#ffffff";}
